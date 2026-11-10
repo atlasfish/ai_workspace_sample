@@ -3,20 +3,20 @@
 ## 0. Project Configuration
 
 > 使用以下人工配置全局替换占位符
-<dir-name>: arc_ai_workspace  
-<project-name>:  ARC 安卓系统基线项目  
-<main-task>: 一体屏逻辑debug + 多音区功能开发  
-<environment>: windows开发平台 + x86安卓模拟器镜像(AAOS 14版本)
-<compile-server-address>: ding_t2@10.70.9.131: /DATA/Joynext/ding_t2/arc-baseline
-<description>: 该项目旨在于OEM定制的ARC 安卓车载系统基线上开发一体逻辑屏与多音区功能
-<team>: Joynext ICPL team
-<dev-scope>: 
+`dir-name`:  arc_ai_workspace  
+`project-name`:  ARC 安卓系统基线项目  
+`main-task`: 一体屏逻辑debug + 多音区功能开发  
+`environment`: windows开发平台 + x86安卓模拟器镜像(AAOS 14版本)
+`compile-server-address`: ding_t2@10.70.9.131: /DATA/Joynext/ding_t2/arc-baseline
+`description`: 该项目旨在于OEM定制的ARC 安卓车载系统基线上开发一体逻辑屏与多音区功能
+`team`: Joynext ICPL team
+`dev-scope`: 
 
 ## 1. Common Workspace Instruction
 
 此目录是为ARC 安卓系统基线项目搭建的Agent协同工作空间, 包含了项目配置/需求输入/变更管理/代码开发/模拟测试等全链路环节. 该工作空间不只是一个单独的Git仓库, 也不是完整的 OEM 安卓基线源码树, 结构化目录的对应关系见第二部分的映射表.  该工作空间从远端克隆副本后, 在本地通过GIT管理更新, 不回传给原远端仓库.
 项目工作区依赖部分外部程序工具, 先检查项目已有依赖和脚本能做什么，再增加依赖或自建工具。不得把密钥写入仓库。
-工作区职责范围不等同于完整的项目任务目标, 而是其子集, 具体定义在 <dev-scope> 配置. 在多人协同开发的情景下, 拷贝该工作区的工程师应该各自配置不同的开发范围, 设定明确边界.
+工作区职责范围不等同于完整的项目任务目标, 而是其子集, 具体定义在 `dev-scope` 配置. 在多人协同开发的情景下, 拷贝该工作区的工程师应该各自配置不同的开发范围, 设定明确边界.
 
 ## 2. Directory Map
 
@@ -38,7 +38,7 @@
 
 - [Gerrit manifest清单仓库](https://cnnincafgert01.joynext.com/plugins/gitiles/android/platform/manifest/+/refs/heads/feature/poc_onescreen_dev_ai)
 - 代码提交分支: feature/poc_onescreen_dev_ai
-- 服务器全量源码仓库地址: <compile-server-address>
+- 服务器全量源码仓库地址: `compile-server-address`
 - 需求输入与验收场景:
 - HLD架构设计:
 - 稳定接口文档:
@@ -73,7 +73,7 @@
 
 ### Agent职责边界
 
-1. 开发范围遵守架构设计中由JN(Joynext)负责的范围以及<scope>中对本工作区开发范围的定义.
+1. 开发范围遵守架构设计中由JN(Joynext)负责的范围以及 `dev-scope` 中对本工作区开发范围的定义.
 2. 禁止越位完成由第三方供应商负责的部分。在必要测试时,可以仅围绕测试场景做轻量MOCK的模拟依赖方模块.
 3. 对于项目中明确用于和其他外部模块交互的接口,以及用注释标注了forzen状态的stub函数接口(外部提供/提供给外部)，任何修改接口定义的决策必须由人类工程师同意并在openspec中更新记录, 否则仅允许对stub接口做实现, 严禁静默修改Stub接口声明。
 4. 在动手新需求之前应当及时在远端gerrit上查看联调件的相关开发进展, 若实现与预期设计出现严重不匹配风险时,应该主动告警人类工程师, 禁止直接改动不在职责范围内的对手件仓库代码.
