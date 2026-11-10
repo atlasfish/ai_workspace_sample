@@ -1,0 +1,15 @@
+{
+  "first_sync": "passed",
+  "unchanged_file_data_bytes": 0,
+  "equal_size_equal_mtime_change": "passed",
+  "fixture_size_bytes": 8388608,
+  "delta_literal_reported": "2.90K bytes",
+  "matched_reported": "8.39M bytes",
+  "changed_file_sha256": "a630550deb953be6001d2da8c6b3b09765c54ae3de5a50b119e988b3af3dfc69",
+  "compressed_file_inplace_update": "passed",
+  "missing_source_error_and_environment_restore": "passed",
+  "paths_with_spaces": "passed",
+  "real_image_update": "passed, 9 files unchanged",
+  "launcher_boot_and_configured_shutdown": "passed",
+  "private_config_excluded_from_zip": true
+}

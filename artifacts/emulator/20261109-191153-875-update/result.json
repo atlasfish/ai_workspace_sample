@@ -1,0 +1,46 @@
+﻿{
+    "finishedAt":  "2026-11-09T19:12:32.0049133+08:00",
+    "dryRun":  false,
+    "runtimeDirectory":  "C:\\Users\\ding_t2\\Documents\\work\\arc_ai_workspace\\dependence\\cwrsync",
+    "server":  "10.70.9.131",
+    "buildDirectory":  "/DATA/Joynext/ding_t2/arc-baseline/out/target/product/jaap_car_emulator_x86_64",
+    "imageDirectory":  "C:\\Users\\ding_t2\\Documents\\work\\arc_ai_workspace\\tools\\emulator\\emulator-image",
+    "files":  [
+                  {
+                      "remote":  "system-qemu.img",
+                      "local":  "system.img"
+                  },
+                  {
+                      "remote":  "vendor-qemu.img",
+                      "local":  "vendor.img"
+                  },
+                  {
+                      "remote":  "ramdisk-qemu.img",
+                      "local":  "ramdisk.img"
+                  },
+                  {
+                      "remote":  "userdata.img",
+                      "local":  "userdata.img"
+                  },
+                  {
+                      "remote":  "encryptionkey.img",
+                      "local":  "encryptionkey.img"
+                  },
+                  {
+                      "remote":  "kernel-ranchu",
+                      "local":  "kernel-ranchu"
+                  },
+                  {
+                      "remote":  "advancedFeatures.ini",
+                      "local":  "advancedFeatures.ini"
+                  },
+                  {
+                      "remote":  "VerifiedBootParams.textproto",
+                      "local":  "VerifiedBootParams.textproto"
+                  },
+                  {
+                      "remote":  "system/build.prop",
+                      "local":  "build.prop"
+                  }
+              ]
+}

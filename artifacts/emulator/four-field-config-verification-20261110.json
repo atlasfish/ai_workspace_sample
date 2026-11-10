@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-10",
+  "result": "passed",
+  "userFields": [
+    "host",
+    "user",
+    "auth",
+    "buildDirectory"
+  ],
+  "localAuth": "sshkey",
+  "checks": [
+    "Four-field loader and source/product/state directory derivation",
+    "System user default keys and public/private pairs discovered by bundled Windows OpenSSH",
+    "Real key authentication and remote shared Status succeeded",
+    "Password environment authentication and remote rsync dry-run succeeded",
+    "8192-byte binary rsync upload/download with spaced paths matched SHA256; remote fixture removed",
+    "Key preflight rejection and invalid auth errors tested with fixture",
+    "PowerShell 5.1 and 7 script parsing/configuration tests",
+    "Extracted distribution with spaces used four-field defaults and real key authenticated Status",
+    "Bundle excludes personal configuration and credentials"
+  ],
+  "scope": "No Android build or emulator boot started."
+}

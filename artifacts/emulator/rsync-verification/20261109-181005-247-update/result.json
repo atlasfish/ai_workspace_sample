@@ -1,0 +1,13 @@
+﻿{
+    "finishedAt":  "2026-11-09T18:10:06.7176119+08:00",
+    "dryRun":  false,
+    "server":  "10.70.9.131",
+    "buildDirectory":  "/DATA/Joynext/ding_t2/arc-deployment/rsync-tool-test",
+    "imageDirectory":  "C:\\Users\\ding_t2\\Documents\\work\\arc_ai_workspace\\.tmp\\emulator-rsync-test\\data\\emulator-image",
+    "files":  [
+                  {
+                      "remote":  "fixture.img",
+                      "local":  "system.img"
+                  }
+              ]
+}

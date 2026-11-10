@@ -1,0 +1,134 @@
+INFO         | Android emulator version 37.1.11.0 (build_id 15917651) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+INFO         | Found systemPath C:\Users\ding_t2\Documents\work\arc_ai_workspace\tools\emulator\emulator-image\
+INFO         | Increasing RAM size to 2560MB
+INFO         | IPv4 server found: 10.70.8.3
+INFO         | Ignore IPv6 address: 4866:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 4866:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 4866:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 506c:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 506c:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 506c:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 6072:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 6072:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 6072:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: f879:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: f879:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: f879:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 4087:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 4087:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 4087:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 588d:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 588d:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 588d:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: a8a2:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: a8a2:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: a8a2:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: d8aa:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: d8aa:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: d8aa:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 8b3:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 8b3:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 8b3:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 28b9:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 28b9:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Ignore IPv6 address: 28b9:1c68:fc01:0:a060:1c68:fc01:0
+INFO         | Guest GLES Driver: Auto (ext controls)
+INFO         | emuglConfig_init: vulkan_mode_selected:host gles_mode_selected:host
+INFO         | emuglConfig_get_vulkan_hardware_gpu_support_info: Found physical GPU 'Intel(R) UHD Graphics', type: VK_PHYSICAL_DEVICE_TYPE_INTEGRATED_GPU, apiVersion: 1.4.323, driverVersion: 0.405.2992
+
+INFO         | emuglConfig_get_vulkan_hardware_gpu_support_info: Found physical GPU 'Intel(R) UHD Graphics', type: VK_PHYSICAL_DEVICE_TYPE_INTEGRATED_GPU, apiVersion: 1.4.323, driverVersion: 0.405.2992
+
+INFO         | Checking system compatibility:
+INFO         |   Checking: hasCompatibleHypervisor
+INFO         |      Ok: Hypervisor compatibility to run avd: `ARC_Feature_20261107` are met
+INFO         |   Checking: hasSufficientSystem
+INFO         |      Ok: System requirements to run avd: `ARC_Feature_20261107` are met
+INFO         |   Checking: hasSufficientHwGpu
+INFO         |      Ok: Hardware GPU requirements to run avd: `ARC_Feature_20261107` are passed
+INFO         |   Checking: hasSufficientDiskSpace
+INFO         |      Ok: Disk space requirements to run avd: `ARC_Feature_20261107` are met
+WARNING      | Could not setup modem simulator config files, modem simulator disabled.
+INFO         | Storing crashdata in: C:\Users\ding_t2\AppData\Local\Temp\\AndroidEmulator\emu-crash-37.1.11.db, detection is enabled for process: 31596
+INFO         | Initializing gfxstream backend
+INFO         | startOpenglesRendererImpl: gpu info
+INFO         | GPU #1
+  Make: 8086
+  Model: Intel(R) UHD Graphics
+  Device ID: a721
+
+INFO         | Disabling implicit Vulkan layers to avoid compatibility issues. Set VK_LOADER_LAYERS_DISABLE manually to disable this behavior.
+INFO         | SharedLibrary::open for [C:\Users\ding_t2\AppData\Local\Android\Sdk\emulator\qemu\windows-x86_64\lib64\vulkan\vulkan-1.dll]
+INFO         | SharedLibrary::open for [C:\Users\ding_t2\AppData\Local\Android\Sdk\emulator\lib64\vulkan\vulkan-1.dll]
+INFO         | Added library: C:\Users\ding_t2\AppData\Local\Android\Sdk\emulator\lib64\vulkan\vulkan-1.dll
+INFO         | Selecting Vulkan device: Intel(R) UHD Graphics, Version: 1.4.323
+INFO         | Using Vulkan externalMemoryMode: OpaqueWin32 for VkEmulation
+INFO         | Initializing VkEmulation features:
+INFO         |     glInteropSupported: false
+INFO         |     useDeferredCommands: true
+INFO         |     createResourceWithRequirements: true
+INFO         |     useVulkanComposition: false
+INFO         |     useVulkanNativeSwapchain: false
+INFO         |     enable guestRenderDoc: false
+INFO         |     ASTC LDR emulation mode: Gpu
+INFO         |     enable ETC2 emulation: true
+INFO         |     enable Ycbcr emulation: false
+INFO         |     guestVulkanOnly: false
+INFO         |     useDedicatedAllocations: false
+INFO         |     guestVulkanMaxApiVersion: 1.3.0
+INFO         |     enableProtectedMemoryEmulation: false
+INFO         | Graphics Adapter Vendor Google (Intel)
+INFO         | Graphics Adapter Android Emulator OpenGL ES Translator (Intel(R) UHD Graphics)
+INFO         | Graphics API Version OpenGL ES 3.0 (4.5.0 - Build 32.0.101.7088)
+INFO         | Graphics API Extensions GL_OES_EGL_sync GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_depth24 GL_OES_depth32 GL_OES_element_index_uint GL_OES_texture_float GL_OES_texture_float_linear GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth_texture GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_packed_depth_stencil GL_OES_vertex_half_float GL_OES_texture_npot GL_OES_rgb8_rgba8 GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_texture_format_BGRA8888 GL_APPLE_texture_format_BGRA8888 
+INFO         | Graphics Device Extensions N/A
+INFO         | Disabling sparse binding feature support
+INFO         | Sending adb public key [QAAAAK92+/mxX2ivUwDrHpS9EJ4X+1NIzXRHnGEjwDsNfOXadhwW90DgW10rhmYBxss5pJ3ILDTUBLBblZ350KyLUugoYZT51zfOTstpZmPOIqUF5Jn90TzpOHfY/ZF9q8ySxU0jU94Z4eiOU2FgAinVO3mnAftWrOWH9UsQbWrVNL3hfQpZnqRGJzq+As4kGaUbZ63RzkWgutFrhNiy8OPWmEJP9vrkxU4B4hHClsbzqaCXI5HIoeAUs/OkVOOWmnLOA2nPjjGq5NNmt2irT5RGV0Wn7GzNlPvR8yzGo9Y3vdOw/H1Wp9QsJRXjDtNbdMdIboyj4vSeBxxbiFjPTOJk4L7WvMPlQDXjS4mvZYoCnJ/7bdo7/5p1oWWagezko3iy8LeZVMRwB1uGuhCWKMVHjfql2UmKJOpqujIGmz2uwfgrBPVkdUkCHlawbIZiXEyu4PDeKlmuMFdU5/MRc1XJKIXQoM/p4xreMXfOM4ia5fCfS2NcsphUdj9LhDzjhRivKhh0WnfIWo1BxY309PwDhvpEDx8lpaXMaKWPABZKEsL2S/elXX5sRzfIWasbIFPUsLM91SsTlqXWfdPDCqKeeUFq5SF9b6O428xPyQCQl9Ckxcp/gDlvdhK0ci+uWdhmTPWPswuGI4uZeiYhdyINYlXleuDYTmtEsXJmGpQ9JchPfGZ/RwEAAQA= @unknown]
+INFO         | Userspace boot properties:
+INFO         |   androidboot.boot_devices=pci0000:00/0000:00:03.0 pci0000:00/0000:00:06.0
+INFO         |   androidboot.dalvik.vm.heapsize=576m
+INFO         |   androidboot.debug.hwui.renderer=skiagl
+INFO         |   androidboot.hardware=ranchu
+INFO         |   androidboot.hardware.gltransport=pipe
+INFO         |   androidboot.hardware.vulkan=ranchu
+INFO         |   androidboot.logcat=*:V
+INFO         |   androidboot.opengles.version=196608
+INFO         |   androidboot.qemu=1
+INFO         |   androidboot.qemu.adb.pubkey=QAAAAK92+/mxX2ivUwDrHpS9EJ4X+1NIzXRHnGEjwDsNfOXadhwW90DgW10rhmYBxss5pJ3ILDTUBLBblZ350KyLUugoYZT51zfOTstpZmPOIqUF5Jn90TzpOHfY/ZF9q8ySxU0jU94Z4eiOU2FgAinVO3mnAftWrOWH9UsQbWrVNL3hfQpZnqRGJzq+As4kGaUbZ63RzkWgutFrhNiy8OPWmEJP9vrkxU4B4hHClsbzqaCXI5HIoeAUs/OkVOOWmnLOA2nPjjGq5NNmt2irT5RGV0Wn7GzNlPvR8yzGo9Y3vdOw/H1Wp9QsJRXjDtNbdMdIboyj4vSeBxxbiFjPTOJk4L7WvMPlQDXjS4mvZYoCnJ/7bdo7/5p1oWWagezko3iy8LeZVMRwB1uGuhCWKMVHjfql2UmKJOpqujIGmz2uwfgrBPVkdUkCHlawbIZiXEyu4PDeKlmuMFdU5/MRc1XJKIXQoM/p4xreMXfOM4ia5fCfS2NcsphUdj9LhDzjhRivKhh0WnfIWo1BxY309PwDhvpEDx8lpaXMaKWPABZKEsL2S/elXX5sRzfIWasbIFPUsLM91SsTlqXWfdPDCqKeeUFq5SF9b6O428xPyQCQl9Ckxcp/gDlvdhK0ci+uWdhmTPWPswuGI4uZeiYhdyINYlXleuDYTmtEsXJmGpQ9JchPfGZ/RwEAAQA= @unknown
+INFO         |   androidboot.qemu.avd_name=ARC_Feature_20261107
+INFO         |   androidboot.qemu.camera_hq_edge_processing=0
+INFO         |   androidboot.qemu.camera_protocol_ver=1
+INFO         |   androidboot.qemu.cpuvulkan.version=4206592
+INFO         |   androidboot.qemu.gltransport.drawFlushInterval=800
+INFO         |   androidboot.qemu.gltransport.name=pipe
+INFO         |   androidboot.qemu.hwcodec.avcdec=2
+INFO         |   androidboot.qemu.hwcodec.hevcdec=2
+INFO         |   androidboot.qemu.hwcodec.vpxdec=2
+INFO         |   androidboot.qemu.settings.system.screen_off_timeout=2147483647
+INFO         |   androidboot.qemu.skin=1848x792
+INFO         |   androidboot.qemu.virtiowifi=1
+INFO         |   androidboot.qemu.vsync=60
+INFO         |   androidboot.serialno=EMULATOR37X1X11X0
+INFO         |   androidboot.vbmeta.digest=38bcfcf36baf076482d4a5bf2e1be00812252ef4ae3c853c62404a071f28ff92
+INFO         |   androidboot.vbmeta.hash_alg=sha256
+INFO         |   androidboot.vbmeta.size=6784
+INFO         |   androidboot.veritymode=enforcing
+WHPX on Windows 10.0.26100 detected.
+Windows Hypervisor Platform accelerator is operational
+INFO         | Monitoring duration of emulator setup.
+INFO         | Activated packet streamer for bluetooth emulation
+INFO         | Successfully initialized netsim WiFi
+INFO         | Setting display: 0 configuration to: 1848x792, dpi: 160x160 
+INFO         | setDisplayActiveConfig: id:0, 1848x792
+INFO         | emulatorSetupEnvironment: Environment scene is not required
+ERROR        | Failed to find ColorBuffer: 36
+INFO         | Boot completed in 75203 ms
+INFO         | Increasing screen off timeout, logcat buffer size to 2M.
+ERROR        | Failed to find ColorBuffer: 156
+INFO         | Wait for emulator (pid 31596) 20 seconds to shutdown gracefully before kill;you can set environment variable ANDROID_EMULATOR_WAIT_TIME_BEFORE_KILL(in seconds) to change the default value (20 seconds)
+
+WARNING      | Not saving state: RAM not mapped as shared
+INFO         | Saving snapshot 'default_boot' using 7 ms
+WARNING      | Emulator client has not yet been configured.. Call configure me first!
+INFO         | removeAll
+WARNING      | Netsim Wifi dns:///localhost:65532 is gone due to Stream removed (CANCELLED)

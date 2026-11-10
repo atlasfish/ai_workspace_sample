@@ -1,0 +1,78 @@
+{
+  "server": {
+    "host": "10.70.9.131",
+    "port": 22,
+    "user": "",
+    "buildDirectory": ""
+  },
+  "ssh": {
+    "authentication": "password",
+    "knownHostsFile": "%USERPROFILE%/.ssh/known_hosts"
+  },
+  "runtime": {
+    "directory": "../../dependence/cwrsync",
+    "askpassExecutable": "../../dependence/ssh-askpass/ssh-askpass.exe"
+  },
+  "local": {
+    "emulatorDirectory": "../emulator",
+    "sdkDirectory": "%LOCALAPPDATA%/Android/Sdk",
+    "logDirectory": "../../artifacts/emulator",
+    "compressReadOnlyImages": true
+  },
+  "avd": {
+    "name": "ARC_Feature_20261107",
+    "port": 5580,
+    "apiLevel": 34,
+    "memoryMb": 2048,
+    "cores": 2,
+    "gpu": "host",
+    "width": 1848,
+    "height": 792,
+    "density": 160,
+    "dataPartitionBytes": 6442450944
+  },
+  "files": [
+    {
+      "remote": "system-qemu.img",
+      "local": "system.img"
+    },
+    {
+      "remote": "vendor-qemu.img",
+      "local": "vendor.img"
+    },
+    {
+      "remote": "ramdisk-qemu.img",
+      "local": "ramdisk.img"
+    },
+    {
+      "remote": "userdata.img",
+      "local": "userdata.img"
+    },
+    {
+      "remote": "encryptionkey.img",
+      "local": "encryptionkey.img"
+    },
+    {
+      "remote": "kernel-ranchu",
+      "local": "kernel-ranchu"
+    },
+    {
+      "remote": "advancedFeatures.ini",
+      "local": "advancedFeatures.ini"
+    },
+    {
+      "remote": "VerifiedBootParams.textproto",
+      "local": "VerifiedBootParams.textproto"
+    },
+    {
+      "remote": "system/build.prop",
+      "local": "build.prop"
+    }
+  ],
+  "build": {
+    "sourceDirectory": "",
+    "target": "jaap_car_emulator_x86_64-userdebug",
+    "jobs": 16,
+    "stateDirectory": ""
+  }
+}

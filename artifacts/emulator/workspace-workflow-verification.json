@@ -1,0 +1,36 @@
+{
+  "verifiedAt": "2026-11-09T19:31:00+08:00",
+  "remoteBuildFixture": {
+    "sourceDirectory": "/DATA/Joynext/ding_t2/arc-deployment/workspace-skill-test/source tree",
+    "target": "fixture-userdebug",
+    "jobs": 2,
+    "checks": [
+      "background Start returned started; subsequent Status returned running",
+      "duplicate Start returned running with same PID 106992",
+      "successful build returned state=succeeded exit_code=0",
+      "failing build returned state=failed exit_code=7",
+      "Log reported lunch target and m=-j2",
+      "production Status returned idle; no production build started"
+    ]
+  },
+  "imageComparison": {
+    "mode": "DryRun",
+    "files": 9,
+    "result": "all unchanged; zero file-content bytes transferred",
+    "log": "20261109-192902-070-update/sync.log"
+  },
+  "runtimeChecks": [
+    "PowerShell 5.1 script parsing passed",
+    "SSH exit 23 propagated as failure",
+    "four SSH authentication environment variables restored, including absent values",
+    "extracted bundle with spaces used tools/config default and packaged SSH successfully",
+    "skill quick_validate passed with Python UTF-8 mode",
+    "OpenSpec strict validation and archive passed"
+  ],
+  "distribution": {
+    "path": "output/release/arc-emulator-tools-20261109.zip",
+    "containsActualConfig": false,
+    "containsWslDefaults": false
+  },
+  "scope": "Tooling verification uses a fixture; no Android rebuild or emulator boot performed in this change."
+}

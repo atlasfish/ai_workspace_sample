@@ -1,0 +1,3 @@
+# Keep emulator documentation; store images and runtime data locally.
+/emulator/*
+!/emulator/README.md

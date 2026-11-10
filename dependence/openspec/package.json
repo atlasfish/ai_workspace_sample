@@ -1,0 +1,12 @@
+{
+  "name": "arc-workspace-openspec-runtime",
+  "version": "1.11.0",
+  "private": true,
+  "description": "Bundled OpenSpec CLI runtime for ARC workspace distribution",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@fission-ai/openspec": "1.11.0"
+  }
+}

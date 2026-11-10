@@ -1,0 +1,24 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261109192928
+Username: Joynext\ding_t2
+RunAs User: Joynext\ding_t2
+Configuration Name: 
+Machine: NINNB6117 (Microsoft Windows NT 10.0.26100.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File tools/scripts/build-emulator.ps1 -ConfigPath .tmp/emulator-workflow/fixture.json -Action Log
+Process ID: 26064
+PSVersion: 5.1.26100.7920
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7920
+BuildVersion: 10.0.26100.7920
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+Control log: C:\Users\ding_t2\Documents\work\arc_ai_workspace\artifacts\emulator\20261109-192928-511-build-log
+**********************
+Windows PowerShell transcript end
+End time: 20261109192929
+**********************

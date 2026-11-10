@@ -1,0 +1,28 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261109180943
+Username: Joynext\ding_t2
+RunAs User: Joynext\ding_t2
+Configuration Name: 
+Machine: NINNB6117 (Microsoft Windows NT 10.0.26100.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\ding_t2\Documents\work\arc_ai_workspace\tools\scripts\update-emulator.ps1 -ConfigPath C:\Users\ding_t2\Documents\work\arc_ai_workspace\.tmp\emulator-rsync-test\fixture.config.json
+Process ID: 56280
+PSVersion: 5.1.26100.7920
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7920
+BuildVersion: 10.0.26100.7920
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+
+[1/1] system.img
+
+
+Completed. Logs: C:\Users\ding_t2\Documents\work\arc_ai_workspace\artifacts\emulator\rsync-verification\20261109-180943-052-update
+**********************
+Windows PowerShell transcript end
+End time: 20261109180944
+**********************

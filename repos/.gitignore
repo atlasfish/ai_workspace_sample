@@ -1,0 +1,4 @@
+# Ignore sub-repositories; track only the mapping registry.
+/*
+!/index.md
+!/.gitignore

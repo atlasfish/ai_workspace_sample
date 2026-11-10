@@ -1,0 +1,30 @@
+{
+  "name": "@fission-ai/openspec",
+  "version": "1.11.0",
+  "homepage": "https://github.com/Fission-AI/OpenSpec",
+  "registry_url": "https://registry.npmjs.org/@fission-ai/openspec/-/openspec-1.11.0.tgz",
+  "archive_path": "../packages/fission-ai-openspec-1.11.0.tgz",
+  "archive_sha256": "84820b173b57204bd7582a47ddae65e85fd492724172acc8e434e97ea1c05c3f",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@inquirer/core": "^11.2.1",
+    "@inquirer/prompts": "^8.5.2",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.0",
+    "cross-spawn": "7.0.6",
+    "diff": "^9.0.0",
+    "fast-glob": "^3.3.3",
+    "ora": "^9.4.1",
+    "yaml": "^2.8.3",
+    "zod": "^4.4.3"
+  },
+  "scope": "Internal team OpenSpec workflow and skill tooling",
+  "entrypoints": [
+    "openspec.cmd",
+    "openspec.ps1",
+    "node_modules/@fission-ai/openspec/bin/openspec.js"
+  ]
+}

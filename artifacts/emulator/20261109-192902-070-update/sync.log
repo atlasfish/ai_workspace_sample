@@ -1,0 +1,51 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261109192902
+Username: Joynext\ding_t2
+RunAs User: Joynext\ding_t2
+Configuration Name: 
+Machine: NINNB6117 (Microsoft Windows NT 10.0.26100.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File tools/scripts/update-emulator.ps1 -DryRun
+Process ID: 92548
+PSVersion: 5.1.26100.7920
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7920
+BuildVersion: 10.0.26100.7920
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+[1/9] system.img: content check / delta sync
+
+
+[2/9] vendor.img: content check / delta sync
+
+
+[3/9] ramdisk.img: content check / delta sync
+
+
+[4/9] userdata.img: content check / delta sync
+
+
+[5/9] encryptionkey.img: content check / delta sync
+
+
+[6/9] kernel-ranchu: content check / delta sync
+
+
+[7/9] advancedFeatures.ini: content check / delta sync
+
+
+[8/9] VerifiedBootParams.textproto: content check / delta sync
+
+
+[9/9] build.prop: content check / delta sync
+
+
+Completed. Logs: C:\Users\ding_t2\Documents\work\arc_ai_workspace\artifacts\emulator\20261109-192902-070-update
+**********************
+Windows PowerShell transcript end
+End time: 20261109192939
+**********************

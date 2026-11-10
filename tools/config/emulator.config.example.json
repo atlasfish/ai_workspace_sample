@@ -1,0 +1,7 @@
+{
+  "host": "10.70.9.131",
+  "user": "YOUR_USER",
+  "auth": "sshkey",
+  "buildDirectory": "/DATA/Joynext/YOUR_USER/arc-baseline",
+  "password": ""
+}

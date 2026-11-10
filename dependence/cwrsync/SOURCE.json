@@ -1,0 +1,96 @@
+{
+  "name": "cwRsync",
+  "version": "6.5.0 x64 free",
+  "homepage": "https://itefix.net/cwrsync/",
+  "archive_url": "https://itefix.net/downloads/cwrsync/cwrsync_6.5.0_x64_free.zip",
+  "archive_sha256": "8dc20afec889908c05c2abaa21d37f3fcad3e7ea5f3f37e95b25e6178f6b983a",
+  "components": {
+    "rsync": "3.5.1",
+    "OpenSSH": "10.6p1",
+    "OpenSSL": "3.5.9",
+    "Cygwin": "3.6.11"
+  },
+  "scope": "Internal team emulator tooling",
+  "files": [
+    {
+      "path": "bin/cygcrypto-3.dll",
+      "sha256": "fc99be37d62234e293fb751f2b9431009d12a115848a1c992b32fcbfe4878206",
+      "bytes": 5388448
+    },
+    {
+      "path": "bin/cyggcc_s-seh-1.dll",
+      "sha256": "b0726f99b747eaa796e58f77fc36ee31904d45f84a1a27cc72443295700c56a1",
+      "bytes": 149152
+    },
+    {
+      "path": "bin/cygiconv-2.dll",
+      "sha256": "0f4b13b36c7e2384827345be4ef1e9eb0669b24e2f32d19ab106832a71fcaf4b",
+      "bytes": 1111200
+    },
+    {
+      "path": "bin/cygidn2-0.dll",
+      "sha256": "9411f481b56e3a2f980c14a1a084ed46b11f88f38ed9bdf76b981f8afc3b1e1e",
+      "bytes": 357024
+    },
+    {
+      "path": "bin/cygintl-8.dll",
+      "sha256": "71231be2e9525e04568d51db12513a3da2db045c70c92ef2e6097bc3737524c5",
+      "bytes": 114336
+    },
+    {
+      "path": "bin/cyglz4-1.dll",
+      "sha256": "b8d1090240c0128a30518718111459475dabba8623acb4c2a492bbc22a85d5b9",
+      "bytes": 145056
+    },
+    {
+      "path": "bin/cygpopt-0.dll",
+      "sha256": "078a6f604ec3c528deb1a634157dea8505ae44e4aff017110b491400690df0cf",
+      "bytes": 49312
+    },
+    {
+      "path": "bin/cygwin1.dll",
+      "sha256": "6287eb3caf96826265430f87a0b114b8a4ba09536e1736e9fff41fe808a71158",
+      "bytes": 3251904
+    },
+    {
+      "path": "bin/cygxxhash-0.dll",
+      "sha256": "d62aeac8d4e08fa59abc6b550edb8393463f38472d3e9a464248901cd5250cdb",
+      "bytes": 42144
+    },
+    {
+      "path": "bin/cygz.dll",
+      "sha256": "f44b7ace1704e0105183b65e08b6e40a17951ebdeb82fa8e8aa6ab70f2d1efec",
+      "bytes": 96928
+    },
+    {
+      "path": "bin/cygzstd-1.dll",
+      "sha256": "8afe4c5b41a3958085679fff171dffd3be59dadeb0e3ea2c4641179ba11e1000",
+      "bytes": 686752
+    },
+    {
+      "path": "bin/rsync.exe",
+      "sha256": "d3cdd03cfc35497779d51be395e6a67cd13b59468e9f7c7599f01b5c70ea0915",
+      "bytes": 569480
+    },
+    {
+      "path": "bin/ssh-add.exe",
+      "sha256": "864d1b2c19eec00fe724be2d1bcc5655cdfd257523cbaf657c4126cb7acd956e",
+      "bytes": 433800
+    },
+    {
+      "path": "bin/ssh-agent.exe",
+      "sha256": "d2fa8b7059a8cc2048f464fdcf1e0d1c74b96dd82a1ba72a562550ac9907c307",
+      "bytes": 413320
+    },
+    {
+      "path": "bin/ssh-keygen.exe",
+      "sha256": "1315346f68c1924be095b9b840b213b19a738d2ab285efcc5d791d239ea16ec4",
+      "bytes": 547464
+    },
+    {
+      "path": "bin/ssh.exe",
+      "sha256": "264ab7dde59dbf1ff2bf7332069e1e28d7a845765977c90d69d2e0c3f5090561",
+      "bytes": 947336
+    }
+  ]
+}

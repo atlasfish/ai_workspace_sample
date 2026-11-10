@@ -1,0 +1,19 @@
+{
+  "runtime": "cwRsync 6.5.0 x64 / rsync 3.5.1 / OpenSSH 10.6p1",
+  "archive_sha256": "8dc20afec889908c05c2abaa21d37f3fcad3e7ea5f3f37e95b25e6178f6b983a",
+  "vendor_rsync_signature": "Valid: ITEFIX SOFTWARE KARAGULLE",
+  "first_sync": "passed",
+  "unchanged_file_data_bytes": 0,
+  "same_size_and_mtime_change": "passed",
+  "fixture_size_bytes": 8388608,
+  "literal_reported": "2.90K bytes",
+  "matched_reported": "8.39M bytes",
+  "modified_sha256": "386a9700678cb312d9cdcb7d269607bc51b1a5e45299c708a8588a0ef9134af9",
+  "ntfs_compressed_inplace_update": "passed",
+  "native_password_authentication": "passed",
+  "error_and_environment_restore": "passed",
+  "real_images": "9 files synchronized; contents unchanged",
+  "extracted_package_with_spaces": "passed",
+  "private_config_excluded": true,
+  "package_bytes": 12504960
+}

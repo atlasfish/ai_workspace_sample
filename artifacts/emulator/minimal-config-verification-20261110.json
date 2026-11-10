@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-10",
+  "result": "passed",
+  "checks": [
+    "Simplified local config resolves to the same values as full config",
+    "Username-only example derives source/state/product directories",
+    "Nested values merge; explicit false values and arrays override defaults",
+    "Explicit remote directories take precedence",
+    "Successive reads use independent defaults",
+    "PowerShell 5.1 and 7 parse/load checks",
+    "Extracted package with spaces resolves bundled runtime and default mappings",
+    "Skill and OpenSpec validation"
+  ],
+  "scope": "Configuration loading only; no remote build or emulator launch."
+}
