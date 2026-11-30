@@ -1,1 +1,3 @@
 /.tmp
+/artifacts/emulator/
+/artifacts/runs/*-push-to-server/

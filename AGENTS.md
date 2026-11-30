@@ -3,14 +3,14 @@
 ## 0. Project Configuration
 
 > 使用以下人工配置全局替换占位符
-`dir-name`:  arc_ai_workspace  
-`project-name`:  ARC 安卓系统基线项目  
-`main-task`: 一体屏逻辑debug + 多音区功能开发  
-`environment`: windows开发平台 + x86安卓模拟器镜像(AAOS 14版本)
-`compile-server-address`: ding_t2@10.70.9.131: /DATA/Joynext/ding_t2/arc-baseline
-`description`: 该项目旨在于OEM定制的ARC 安卓车载系统基线上开发一体逻辑屏与多音区功能
-`team`: Joynext ICPL team
-`dev-scope`: 
+- `dir-name`:  arc_ai_workspace
+- `project-name`:  ARC 安卓系统基线项目
+- `main-task`: 一体屏逻辑debug + 多音区功能开发
+- `environment`: windows开发平台 + x86安卓模拟器镜像(AAOS 14版本)
+- `compile-server-address`: 见成员本地 `tools/config/emulator.config.json`（主机、账号和源码根目录）
+- `description`: 该项目旨在于OEM定制的ARC 安卓车载系统基线上开发一体逻辑屏与多音区功能
+- `team`: Joynext ICPL team
+- `dev-scope`: 由领题成员填写负责模块及允许修改的仓库
 
 ## 1. Common Workspace Instruction
 
@@ -37,7 +37,16 @@
 ## 3. Input Source Lookup
 
 - [Gerrit manifest清单仓库](https://cnnincafgert01.joynext.com/plugins/gitiles/android/platform/manifest/+/refs/heads/feature/poc_onescreen_dev_ai)
-- 代码提交分支: feature/poc_onescreen_dev_ai
+- 基线 manifest 分支：`feature/poc_onescreen_dev_ai`。模块提交分支以对应仓库和任务说明为准。
+- 编译、状态查询、镜像同步和启动参见 [共用工具](tools/scripts/README.md)。编译入口使用已经准备好的服务器源码树。需要初始化独立源码目录时，在服务器上执行以下命令，其中 `YOUR_USER` 替换为个人 Gerrit 账号：
+
+  ```bash
+  repo init --git-lfs -u ssh://YOUR_USER@cnnincafgert01.joynext.com:29418/android/platform/manifest -b feature/poc_onescreen_dev_ai -m main_onescreen_dev.xml -g all
+  repo sync -c -j8
+  repo forall -c 'echo "${REPO_PROJECT}"; git lfs pull'
+  ```
+
+  模拟器 lunch 目标为 `jaap_car_emulator_x86_64-userdebug`。切换既有源码树的 manifest 或执行同步前，核对目标分支及未提交改动。
 - 服务器全量源码仓库地址: `compile-server-address`
 - 需求输入与验收场景:
 - HLD架构设计:
@@ -84,6 +93,16 @@
 2. 优先使用项目已有能力和成熟依赖。
 3. 做出决策前，应调研成熟产品如何解决相同问题。采用经过验证的模式，以减少从零开始开发的需求。
 4. 模块架构决策要考虑长期维护，不接受未明确标注的临时方案。
+
+### 代码评审与回复规范
+
+- 评审意见标明严重度，解释具体触发场景、影响和修正方向，在最小相关代码行留下行评；证据不足的疑点列在总结中。
+- 回复逐条说明处理结果，附代码位置或验证证据；待验证和待确认事项保持开放。
+- 发布或回复 Gerrit 评论须有操作者的明确请求。核对目标 Patch Set，将同轮行评合并为一次评审发布并回读确认。环境已安装 `code-review-output` 或 `gerrit-toolkit` 时，按技能名加载并遵循其要求；缺少授权或写入能力时保留草稿并报告。
+
+### 跨模块任务交接
+
+任务卡列出固定的 manifest／镜像基线、负责模块与可修改仓库、依赖接口及负责人、共用构建与启动入口，以及可复现的验收场景。交付材料包含改动提交和必要证据，接收方依据任务卡独立复现。
 
 ### 人工介入决策策略
 
