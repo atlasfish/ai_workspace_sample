@@ -1,6 +1,7 @@
 ﻿param(
     [string]$ConfigPath = (Join-Path $PSScriptRoot '..\config\emulator.config.json'),
-    [switch]$Headless
+    [switch]$Headless,
+    [switch]$NoAudio
 )
 
 $ErrorActionPreference = 'Stop'
@@ -17,7 +18,8 @@ Initialize-EmulatorAvd $config
 $logDirectory = New-EmulatorRunDirectory $config 'start'
 $launchArgs = @('-avd', $config.avd.name, '-port', $config.avd.port,
     '-memory', $config.avd.memoryMb, '-cores', $config.avd.cores,
-    '-gpu', $config.avd.gpu, '-no-snapshot', '-no-audio')
+    '-gpu', $config.avd.gpu, '-no-snapshot')
+if ($NoAudio -or $Headless) { $launchArgs += '-no-audio' }
 if ($Headless) { $launchArgs += '-no-window' }
 $windowStyle = if ($Headless) { 'Hidden' } else { 'Normal' }
 $process = Start-Process -FilePath $emulatorPath -ArgumentList $launchArgs -WindowStyle $windowStyle `
@@ -25,4 +27,5 @@ $process = Start-Process -FilePath $emulatorPath -ArgumentList $launchArgs -Wind
     -RedirectStandardError (Join-Path $logDirectory 'stderr.log') -PassThru
 $process.Id | Set-Content -LiteralPath (Join-Path $config.local.emulatorDirectory 'emulator.pid')
 Write-Host "AVD: $($config.avd.name); ADB: emulator-$($config.avd.port); PID: $($process.Id)"
+Write-Host "Images: $imageDirectory"
 Write-Host "Logs: $logDirectory"

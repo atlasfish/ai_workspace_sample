@@ -91,6 +91,7 @@ function Initialize-EmulatorAvd {
         'hw.lcd.width' = $Config.avd.width
         'hw.lcd.height' = $Config.avd.height
         'hw.lcd.density' = $Config.avd.density
+        'hw.multi_display_window' = 'yes'
         'showDeviceFrame' = 'no'
         'skin.dynamic' = 'yes'
         'disk.dataPartition.size' = $Config.avd.dataPartitionBytes

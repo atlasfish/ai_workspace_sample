@@ -2,7 +2,7 @@
 
 ## 入口
 
-- 双击 `start-emulator.cmd` 启动模拟器。
+- 双击 `start-emulator.cmd` 启动模拟器。窗口模式默认开启声音。
 - 双击 `update-emulator.cmd` 从服务器更新镜像，查看同步进度和传输统计。
 - 双击 `build-emulator.cmd` 触发服务器后台编译。
 - 运行 `push-to-server.ps1`（或 `push-to-server.cmd`）将 `repos/` 下的本地子仓库改动通过 rsync 镜像推送到编译服务器。
@@ -15,7 +15,7 @@ tools/
   scripts/                 编译、同步、启动脚本
   config/                  环境配置与分发示例
   emulator/
-    emulator-image/        镜像文件
+    emulator-image/        长期复用的启动和演示镜像
     <avd.name>.avd/        模拟器用户数据
 artifacts/emulator/        按运行时间保存的日志和同步结果
 dependence/cwrsync/         Windows rsync、SSH、DLL 与许可证
@@ -55,7 +55,7 @@ dependence/packages/        官方发行归档
 
 `tools/config/emulator.defaults.json` 统一保存 SSH 端口、lunch 目标、编译并行度、镜像文件映射、SDK/工具路径和 AVD 参数。团队维护此文件，使用者维护四字段用户配置。
 
-默认 SSH 端口为 22，lunch 目标为 `jaap_car_emulator_x86_64-userdebug`，并行度为 16；镜像位于 `tools/emulator`，SDK 位于 `%LOCALAPPDATA%/Android/Sdk`，日志位于 `artifacts/emulator`。Windows 相对路径以用户配置文件所在目录为基准，支持 `%LOCALAPPDATA%` 和 `%USERPROFILE%`。首次连接将主机密钥写入用户 known_hosts。
+默认 SSH 端口为 22，lunch 目标为 `jaap_car_emulator_x86_64-userdebug`，并行度为 16，AVD 使用 4 核、3072 MiB 内存和 `5120×1600` 主显示；镜像位于 `tools/emulator`，SDK 位于 `%LOCALAPPDATA%/Android/Sdk`，日志位于 `artifacts/emulator`。Windows 相对路径以用户配置文件所在目录为基准，支持 `%LOCALAPPDATA%` 和 `%USERPROFILE%`。首次连接将主机密钥写入用户 known_hosts。
 
 ## 运行环境与分发
 
@@ -67,11 +67,11 @@ dependence/packages/        官方发行归档
 
 ## 更新行为
 
-更新读取编译输出目录，直接映射 `system-qemu.img`、`vendor-qemu.img` 和 `ramdisk-qemu.img` 等文件。运行前完成服务器编译。
+更新读取编译输出目录，直接映射 `system-qemu.img`、`vendor-qemu.img` 和 `ramdisk-qemu.img` 等文件。运行前完成服务器编译。通过 `-RemoteProductDirectory` 指定独立构建产物所在的服务器绝对路径（包含镜像文件的产品输出目录），并在同步结果中记录该路径。
 
 rsync 使用内容校验与块级差分。文件大小和修改时间相同的内容变更也参与比较。控制台显示文件序号、文件重建百分比、速度和统计：`Literal data` 为差异文件内容，`Matched data` 为复用的本地内容，`Total bytes sent/received` 包含校验和协议数据。
 
-更新关闭配置指定的运行中 AVD。镜像写入 `emulator-image`；AVD 用户数据保存在独立的 `.avd` 目录。同步成功后写入镜像元数据、注册 AVD，并按配置压缩只读镜像。同步中断后，重新运行入口会重新校验并同步剩余差异；同步成功后再启动模拟器。
+更新关闭配置指定的运行中 AVD。镜像写入 `emulator-image`；AVD 用户数据保存在独立的 `.avd` 目录。同步成功后写入镜像元数据、注册 AVD，并按配置压缩只读镜像。rsync 在单个文件同步完成后替换目标文件，`.rsync-partial/` 保存未完成的差分传输数据。同步时预留最大单个更新文件的临时写入空间；断线后以同一来源重跑，整批同步退出成功后再启动模拟器。
 
 ## 命令行
 
@@ -80,13 +80,19 @@ rsync 使用内容校验与块级差分。文件大小和修改时间相同的�
 .\build-emulator.ps1 -Action Status
 .\build-emulator.ps1 -Action Log
 .\start-emulator.ps1
+.\start-emulator.ps1 -NoAudio
 .\start-emulator.ps1 -Headless
 .\update-emulator.ps1
 .\update-emulator.ps1 -DryRun
 .\update-emulator.ps1 -ConfigPath ..\config\team-member.json
+.\update-emulator.ps1 -RemoteProductDirectory /path/to/out/target/product/jaap_car_emulator_x86_64
 ```
 
 `-DryRun` 比较文件并显示计划，不停止运行中的模拟器或写入镜像。每次运行的日志和同步结果保存在 `local.logDirectory` 下的时间戳目录中。
+
+## 源码推送权限
+
+`push-to-server.ps1` 按内容同步工作树，保留服务器上已有文件和目录的权限，包括内容发生变化的文件。新建常规文件的读写权限由发送端权限与接收端默认 ACL 或 umask 共同决定，执行位关闭。新增可执行脚本或需要调整已有执行位时，在服务器上单独设置权限。
 
 ## 远端编译
 
