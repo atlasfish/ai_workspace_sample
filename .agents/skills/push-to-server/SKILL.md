@@ -15,7 +15,7 @@ description: 将本地 repos/ 目录下的子仓库代码改动通过 rsync 镜�
    - `本地路径` 支持相对于工作区根目录（如 `repos/packages/apps/Car`）或相对于 `repos/` 目录的子路径。
    - `远端仓库` 支持相对于服务器源码根目录 `buildDirectory` 的相对路径（如 `packages/apps/Car`）或服务器绝对路径。
 2. **Git 提交整洁度检查**：默认要求本地子仓库无未提交修改（遵循 `AGENTS.md` 中“先按功能单位提交 Git 记录再推送”的规范）。若处于快速调试阶段需推送未提交改动，可显式附加 `-AllowDirty`。
-3. **镜像级同步（防残留）**：使用 `rsync -rlptDzv --checksum --delete --exclude=.git --exclude=.git/`，确保本地新增、修改、重命名或删除的文件与远端目录严格一致，同时保护远端仓库自身的 `.git` 元数据不被覆盖。
+3. **镜像级同步（防残留）**：rsync 按内容校验并同步新增、修改、重命名和删除，保留远端 `.git` 元数据。`--no-perms` 保留远端已有文件及目录的权限，`--chmod=Fugo-x` 清除新建常规文件的执行位。新建文件的权限受接收端默认 ACL 或 umask 约束；需要执行位的新文件在服务器上单独设置权限。
 4. **审计留痕**：每次推送自动在 `artifacts/runs/<timestamp>-push-to-server/` 下生成 `push.log` 与 `result.json`（含本地 `HEAD` commit SHA 与文件变更统计）。
 
 ## 常用命令

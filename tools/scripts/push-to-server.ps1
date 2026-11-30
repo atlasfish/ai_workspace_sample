@@ -168,7 +168,9 @@ try {
         $sourceCygwin = (Get-CygwinPath $entry.localPath).TrimEnd('/') + '/'
         $destSpec = '{0}@{1}:{2}/' -f $config.server.user, $config.server.host, $entry.remotePath.TrimEnd('/')
         $rsyncArgs = @(
-            '-rlptDzv',
+            '-rltDzv',
+            '--no-perms',
+            '--chmod=Fugo-x',
             '--checksum',
             '--delete',
             '--exclude=.git',
