@@ -48,9 +48,18 @@
 
   模拟器 lunch 目标为 `jaap_car_emulator_x86_64-userdebug`。切换既有源码树的 manifest 或执行同步前，核对目标分支及未提交改动。
 - 服务器全量源码仓库地址: `compile-server-address`
-- 需求输入与验收场景:
-- HLD架构设计:
-- 稳定接口文档:
+
+### 飞书项目资料
+
+飞书原文是需求、架构和接口的权威来源；`docs/inputs/` 保存供本地查阅的副本。如有差异，以对应的飞书原文为准。
+
+- 需求与验收场景：[多音区需求整理](https://joynextcom.feishu.cn/docx/PmpLdsLB4oZXKtxkYdqcxqatntc)
+- 架构设计：[多音区架构设计](https://joynextcom.feishu.cn/docx/GyULddwXgo74XgxYjDjcWhaKn5g)
+- 场景交互时序：[HLD 场景时序](https://joynextcom.feishu.cn/wiki/Qkssw1yv5ikTAEkcVt8cryPMnvd)
+- 稳定接口：
+  - [WMShellExt 接口](https://joynextcom.feishu.cn/base/CNBKbze9KaXnmksoruNcqgMCn0u?table=tblad9s6v6JqV2PI)
+  - [AudioExt 接口](https://joynextcom.feishu.cn/docx/CUJDd5ZPboHRUgx6KIzcqNaxn4f)
+- 项目进展与过程资料：[飞书汇总文档](https://joynextcom.feishu.cn/docx/MEjidsyOYoxZjPxBT2ncHmUYnLg)
 
 ## 4. Agent Workflow
 
